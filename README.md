@@ -1,27 +1,22 @@
 # aaxyat-paseo
 
-A [Paseo](https://paseo.sh/) plugin that bundles global `AGENTS.md` instructions, 144 curated agent skills, `/skill-name` slash commands, agent skill tools, and a workspace/sidebar dashboard panel into a single installation.
+A [Paseo](https://paseo.sh/) plugin that injects global `AGENTS.md` rules, 144 curated agent skills, `/skill-name` slash commands, skill agent tools, and a workspace dashboard panel.
 
 ## Features
 
-- **Global `AGENTS.md` injection**: Appends bundled global agent rules on interactive session open via `agent.open.before`.
-- **144 bundled skills**:
-  - Exposed as `/<skill-name>` slash commands (including `disable-model-invocation` skills such as `/unslop`, `/architect`, `/arena`, `/ketchup`, and `/swarm`).
-  - Exposed as `list_aaxyat_skills` and `read_aaxyat_skill` agent tools via `defineAgentTool`.
-- **Dashboard panel & sidebar screen**: View workspace/global instruction files, `~/Documents/Agents` durable workspace status, configured plugins and MCP servers, and a searchable catalog of all 144 skills (open via **aaxyat-paseo** in the sidebar, workspace `+` tab / **Explorer**, **Cmd+K → Open aaxyat-paseo panel**, or `/aaxyat-panel`).
-- **Settings**: Toggle `AGENTS.md` injection, agent tools, launch skill index, or slash command mode under **Settings → Plugins → aaxyat-paseo** (or `/aaxyat-paseo`).
+- Global `AGENTS.md` injection via `agent.open.before` on every interactive session open.
+- 144 bundled skills, exposed as `/skill-name` slash commands (including `disable-model-invocation` skills such as `/unslop`, `/architect`, `/arena`, `/ketchup`, and `/swarm`) and as `list_aaxyat_skills` / `read_aaxyat_skill` agent tools via `defineAgentTool`.
+- Dashboard panel and sidebar screen. Shows workspace and global instruction files, `~/Documents/Agents` durable workspace status, configured plugins and MCP servers, and a searchable skill catalog. Open via `aaxyat-paseo` in the sidebar, the workspace `+` tab / Explorer, `Cmd+K > Open aaxyat-paseo panel`, or `/aaxyat-panel`.
+- Settings under `Settings > Plugins > aaxyat-paseo` (or `/aaxyat-paseo`): toggle `AGENTS.md` injection, agent tools, skill index launch, and slash command mode.
 
 ## Install
 
-Ensure **Enable plugins** is turned on in Paseo (**Settings → Plugins**), then install from GitHub:
+Turn on `Enable plugins` in `Settings > Plugins`, then install from GitHub:
 
 ```bash
 paseo plugin add git:aaxyat/aaxyat-paseo
-```
 
-Or install a tagged release:
-
-```bash
+# or pin to a release
 paseo plugin add git:aaxyat/aaxyat-paseo --ref v0.1.0
 ```
 
