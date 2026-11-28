@@ -1,0 +1,9 @@
+{
+  "id": "aaxyat-paseo",
+  "name": "aaxyat-paseo",
+  "description": "Bundles global AGENTS.md rules and curated skills as Paseo slash commands, agent tools, and launch instructions.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  }
+}
